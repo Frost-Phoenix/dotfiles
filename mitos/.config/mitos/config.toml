@@ -64,7 +64,7 @@ show = "multiple"
 
 [editor.completion]
 trigger-delay = 0
-trigger-length = 3
+trigger-length = 2
 word.trigger-length = 3
 preview-insert = false
 
