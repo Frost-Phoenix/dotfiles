@@ -14,7 +14,7 @@ inherits = "gruvbox"
 ## more visible whitespaces and rulers
 "ui.virtual.whitespace" = "gray"
 "ui.virtual.indent-guide" = "bg4"
-"ui.virtual.ruler" = { fg = "gray", bg = "bg1" }
+"ui.virtual.ruler" = { fg = "bg4", bg = "bg1" }
 
 ## better highlight on match
 "ui.cursor.match" = { fg = "purple0", modifiers = ["bold"] }
