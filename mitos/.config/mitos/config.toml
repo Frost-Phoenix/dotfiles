@@ -114,6 +114,10 @@ C-Q = ":quit"
 space.i = { label = "Show Changes",     command = ":vcs-show-change" }
 space.I = { label = "Restore Changes",  command = ":vcs-restore-change" }
 space.W = { label = "Toggle soft wrap", command = ":toggle soft-wrap.enable" }
+space.'.' = { label = "Toggle hidden in pickers", command = [
+  ":toggle file-picker.git-ignore",
+  ":toggle file-explorer.git-ignore",
+] } # only last is applied
 
 # Double space for apps binds
 [keys.normal.space.space]
@@ -133,3 +137,12 @@ C-l = "move_char_right"
 ":buffer-name" = ":sh echo -n $(basename %{buffer_name}) | wl-copy"
 ":buffer-path" = ":sh echo -n %{file_path_absolute} | wl-copy"
 ":buffer-position" = ":sh echo -n %{file_path_absolute}:%{cursor_line}:%{cursor_column} | wl-copy"
+":leaf-buffer" = [
+  "select_all",
+  ":pipe-to 'cat > /tmp/mitos-leaf.md'",
+  ':noop %sh_interactive{leaf /tmp/mitos-leaf.md >/dev/tty}',
+  ":sh rm -f /tmp/mitos-leaf.md",
+  "undo_selection",
+]
+
+# leaf-selection
