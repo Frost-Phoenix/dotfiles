@@ -41,6 +41,7 @@ right = [
   "file-indent-style",
   "position",
   "position-percentage",
+  "spacer",
   "total-line-numbers",
   "spacer",
   "file-encoding"
