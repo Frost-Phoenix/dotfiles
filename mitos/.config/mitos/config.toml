@@ -26,13 +26,13 @@ mode.normal = "NORMAL"
 mode.insert = "INSERT"
 mode.select = "SELECT"
 left = [
-    "mode",
-    "spinner",
-    "branch",
-    "file-name",
-    "read-only-indicator",
-    "file-modification-indicator",
-    "debug-session",
+  "mode",
+  "spinner",
+  "branch",
+  "file-name",
+  "read-only-indicator",
+  "file-modification-indicator",
+  "debug-session",
 ]
 right = [
   "search-position",
@@ -44,7 +44,7 @@ right = [
   "spacer",
   "total-line-numbers",
   "spacer",
-  "file-encoding"
+  "file-encoding",
 ]
 
 [editor.command-line]
@@ -66,7 +66,7 @@ show = "multiple"
 [editor.completion]
 trigger-delay = 0
 trigger-length = 2
-word.trigger-length = 3
+word.trigger-length = 2
 preview-insert = false
 
 [editor.cursor]
@@ -112,8 +112,8 @@ C-Q = ":quit"
 
 "`" = "switch_case"
 
-space.i = { label = "Show Changes",     command = ":vcs-show-change" }
-space.I = { label = "Restore Changes",  command = ":vcs-restore-change" }
+space.i = { label = "Show Changes", command = ":vcs-show-change" }
+space.I = { label = "Restore Changes", command = ":vcs-restore-change" }
 space.W = { label = "Toggle soft wrap", command = ":toggle soft-wrap.enable" }
 space.'.' = { label = "Toggle hidden in pickers", command = [
   ":toggle file-picker.git-ignore",
@@ -123,7 +123,7 @@ space.'.' = { label = "Toggle hidden in pickers", command = [
 # Double space for apps binds
 [keys.normal.space.space]
 l = { label = "Lazygit", command = ":noop %sh_interactive{lazygit}" }
-m = { label = "Leaf",    command = ":noop %sh_interactive{leaf %{file_path_absolute} >/dev/tty}" }
+m = { label = "Leaf", command = ":noop %sh_interactive{leaf %{file_path_absolute} >/dev/tty}" }
 f = { label = "Superfile (working dirrectory)", command = ":noop %sh_interactive{spf %{current_working_directory} >/dev/tty}" }
 F = { label = "Superfile (buffer dirrectory)", command = ":noop %sh_interactive{spf %{buffer_directory} >/dev/tty}" }
 
