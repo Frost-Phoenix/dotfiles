@@ -106,7 +106,7 @@ abbr -a -- diff "delta"
 
 # --- dnf --- #
 abbr -a -- in 'sudo dnf in'
-abbr -a -- update 'sudo dnf upgrade --refresh && flatpak update'
+abbr -a -- update 'sudo dnf upgrade --refresh && flatpak update && cargo install-update -ag'
 abbr -a -- clean 'sudo dnf clean all && sudo dnf autoremove'
 
 # --- git --- #
