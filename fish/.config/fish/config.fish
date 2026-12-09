@@ -91,7 +91,6 @@ alias notes "m ~/Documents/notes/"
 abbr -a -- mk "mkdir -p"
 abbr -a -- copy "wl-copy"
 abbr -a -- dsize "du -hs"
-abbr -a -- open "xdg-open"
 abbr -a -- icat "kitten icat"
 abbr -a -- py "python"
 abbr -a -- ipy "ipython"
@@ -99,10 +98,7 @@ abbr -a -- gfixf "gramma -l fr listen"
 abbr -a -- gfixe "gramma -l en listen"
 
 # --- program overide --- #
-abbr -a -- cat "bat"
-abbr -a -- less "bat"
 abbr -a -- code "codium"
-abbr -a -- diff "delta"
 
 # --- dnf --- #
 abbr -a -- in 'sudo dnf in'
