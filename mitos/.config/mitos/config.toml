@@ -104,6 +104,7 @@ A-f = "file_picker_in_current_working_directory"
 A-e = "file_explorer_in_current_working_directory"
 
 A-w = ":toggle whitespace.render all trailing"
+"A-/" = ":clear-search-highlights"
 
 C-s = ":write"
 C-S = ":write-all"
