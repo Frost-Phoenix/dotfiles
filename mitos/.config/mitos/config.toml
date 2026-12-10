@@ -28,6 +28,7 @@ mode.insert = "INSERT"
 mode.select = "SELECT"
 left = [
   "mode",
+  "activity",
   "spinner",
   "branch",
   "file-name",
@@ -41,11 +42,8 @@ right = [
   "register",
   "file-indent-style",
   "position",
-  "position-percentage",
-  "spacer",
   "total-line-numbers",
   "spacer",
-  "file-encoding",
 ]
 
 [editor.command-line]
