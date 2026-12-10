@@ -62,10 +62,13 @@ enable = true
 [editor.bufferline]
 show = "multiple"
 
+[editor.lsp]
+references.include-declaration = false
+
 [editor.completion]
 trigger-delay = 0
-trigger-length = 2
-word.trigger-length = 2
+trigger-length = 1
+word.trigger-length = 1
 preview-insert = false
 
 [editor.cursor]
