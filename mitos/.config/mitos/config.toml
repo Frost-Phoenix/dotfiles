@@ -64,6 +64,7 @@ show = "multiple"
 
 [editor.lsp]
 references.include-declaration = false
+signature-help.show-documentation = false
 
 [editor.completion]
 trigger-delay = 0
