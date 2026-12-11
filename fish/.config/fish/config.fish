@@ -157,6 +157,11 @@ function help --description 'Get the help of the given command. First look for m
         return 0
     end
 
+    if not command -q $argv
+        echo "command not found: $argv"
+        return 127
+    end
+
     if command -q bat
         $argv --help 2>&1 | bat -p -l help --strip-ansi always
         return $pipestatus[1]
