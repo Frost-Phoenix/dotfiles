@@ -1,0 +1,9 @@
+[[language]]
+name = "json"
+formatter = { command = "jq", args = ["."] }
+auto-format = true
+
+[[language]]
+name = "jsonc"
+formatter = { command = "jq", args = ["."] }
+auto-format = true
