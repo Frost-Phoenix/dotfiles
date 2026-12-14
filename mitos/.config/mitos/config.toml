@@ -113,6 +113,8 @@ A-j = "scroll_down"
 A-f = "file_picker_in_current_working_directory"
 A-e = "file_explorer_in_current_working_directory"
 
+A-J = ["join_lines_and_select_spaces", "delete_selection"]
+
 A-w = ":toggle whitespace.render all trailing"
 "A-/" = ":clear-search-highlights"
 
