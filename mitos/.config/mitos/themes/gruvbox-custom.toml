@@ -19,6 +19,9 @@ inherits = "gruvbox"
 ## better highlight on match
 "ui.cursor.match" = { fg = "purple0", modifiers = ["bold"] }
 
+## enum variant is a constant
+"type.enum.variant" = { fg = "purple1", modifiers = ["italic"] }
+
 ## Dark hard varriant palette
 [palette]
 bg0 = "#1d2021"
